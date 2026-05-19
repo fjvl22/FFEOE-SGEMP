@@ -1,0 +1,20 @@
+<odoo>
+    <template id="report_citas">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="cita">
+                <div>
+                    <strong>Servicio:</strong> <t t-esc="cita.servicio_id.name"/>
+                    <br/>
+                    <strong>Cliente:</strong> <t t-esc="cita.cliente"/>
+                    <br/>
+                    <strong>Fecha y hora:</strong> <t t-esc="cita.fecha_hora"/>
+                    <br/>
+                    <strong>Estado:</strong> <t t-esc="cita.estado"/>
+                </div>
+                <hr/>
+            </t>
+        </t>
+    </template>
+
+    <report id="citas_report_action" model="cita.cita" string="Informe de citas" report_type="qweb-pdf" name="cita_previa.report_citas" file="cita_previa.report_citas" print_report_name="'Citas'"/>
+</odoo>

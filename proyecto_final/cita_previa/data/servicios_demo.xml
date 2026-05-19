@@ -1,0 +1,7 @@
+<record id="servicio_secretaria" model="cita.servicio">
+    <field name="name">Secretaría</field>
+    <field name="hora_inicio">9.0</field>
+    <field name="hora_fin">13.5</field>
+    <field name="duracion">15</field>
+    <field name="capacidad">2</field>
+</record>
